@@ -616,7 +616,10 @@
         "R8: ORM performance anti-patterns (Chen et al., ICSE 2014) · Nour and Adhiraj",
         "R9: GenAI accessibility checking (He, Huq and Malek, FSE 2025) · David and Lina"
       ],
-      "notes": "Two pairs, one reading each, from the 13-reading list in the reading-presentation handout. Pre-reads posted 48h ahead. Running order: R8 first, then R9. 30 minutes each: 20 of talk, 10 of discussion."
+      "notes": "Two pairs, one reading each, from the 13-reading list in the reading-presentation handout. Pre-reads posted 48h ahead. Running order: R8 first, then R9. 30 minutes each: 20 of talk, 10 of discussion.",
+      "materials": {
+        "slides": "pathname:///reading-presentations/r9-genai-accessibility/slides.pdf"
+      }
     },
     {
       "lectureId": "s33-working-session",
