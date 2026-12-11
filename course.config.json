@@ -622,6 +622,7 @@
       "notes": "Two pairs, one reading each, from the 13-reading list in the reading-presentation handout. Pre-reads posted 48h ahead. Running order: R8 first, then R9. 30 minutes each: 20 of talk, 10 of discussion.",
       "materials": {
         "presentations": [
+	          { "label": "R8 slides", "url": "pathname:///reading-presentations/r8-orm-anti-patterns/slides.pdf" },
           { "label": "R9 slides", "url": "pathname:///reading-presentations/r9-genai-accessibility/slides.pdf" }
         ]
       }
